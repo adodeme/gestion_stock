@@ -1,0 +1,49 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Inter,Arial,sans-serif;
+  background:#f8fafc;
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+input,
+select{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  background:white;
+  box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+button{
+  cursor:pointer;
+}
+
+.search-box{
+  margin-bottom:20px;
+}
+
+.filters{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.filters button{
+  border:none;
+  padding:10px 15px;
+  border-radius:12px;
+  background:white;
+  box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
